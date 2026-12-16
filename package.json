@@ -15,7 +15,7 @@
   "dependencies": {
     "@fontsource/cormorant-garamond": "^5.3.0",
     "@fontsource/geist-mono": "^5.3.0",
-    "@fontsource/inter-tight": "^5.3.0",
+    "@fontsource/inter-tight": "^5.3.1",
     "astro": "^7.4.4"
   },
   "engines": {
